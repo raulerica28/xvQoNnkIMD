@@ -1,0 +1,16 @@
+import random
+
+def generate_random_numbers(n):
+    return [random.randint(1, 100) for _ in range(n)]
+
+n = random.randint(10, 20)
+random_numbers = generate_random_numbers(n)
+
+average = sum(random_numbers) / n
+largest_number = max(random_numbers)
+smallest_number = min(random_numbers)
+
+print("Randomly generated numbers:", random_numbers)
+print("Average:", average)
+print("Largest number:", largest_number)
+print("Smallest number:", smallest_number)
